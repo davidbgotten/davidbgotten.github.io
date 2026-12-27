@@ -116,6 +116,10 @@ nav .cta{padding:0 20px;border-radius:11px;background:var(--blue);font-weight:70
 .pic.logs{background:#070b20}.pic.run{display:grid;align-content:center;justify-content:center;background:#070b20;font:500 clamp(13px,1.04vw,15px)/1.85 "JetBrains Mono",monospace;color:var(--ink)}.run div{white-space:pre}.run b{font-weight:500;color:#8fb4ff}.run em{font-style:normal;color:var(--sun)}.run small{color:#8e9ac6;font-size:14px}
 .txt small{font-size:15px;color:var(--soft);margin-bottom:6px}
 .duo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px}
+.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.four .pic.rad{justify-content:center}
+.pot{display:flex;flex-direction:column;justify-content:center;gap:14px;padding:0 clamp(20px,2.6vw,36px)}.pot p{font-size:15px;line-height:1.25;max-width:none}.pot ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.pot li{display:grid;grid-template-columns:4.6em minmax(0,1fr) 3.4em;gap:12px;align-items:center;font-size:15px;line-height:1.4}.pot code{font:500 15px "JetBrains Mono",monospace}.pot i{height:16px;border-radius:4px;background:linear-gradient(90deg,#b9c7ff,#b9c7ff) 0/var(--w) 100% no-repeat,#0a114060}.pot li:first-child i{background-image:linear-gradient(90deg,var(--sun),var(--sun))}.pot b{text-align:right;font-variant-numeric:tabular-nums}
 .ln{display:flex;flex-wrap:wrap;gap:4px 22px}.txt .ln{color:var(--ink);font-weight:700}.ln a{min-height:44px;display:flex;align-items:center}
 .duo article{display:flex;flex-direction:column;transition:border-color .3s,box-shadow .3s}
 .duo article:hover{border-color:#6f8ce8;box-shadow:inset 0 1px 0 #ffffff1f,0 28px 60px #03061ac0}
@@ -186,7 +190,7 @@ nav .cta{padding:0 20px;border-radius:11px;background:var(--blue);font-weight:70
     <p class="role"><span class="nb" lang="nb">Jeg vil jobbe med</span><span class="en" lang="en">I want to work in</span> <br><span id="role"></span><span class="caret" aria-hidden="true"></span></p>
     <p class="lead"><span class="nb" lang="nb">Dataingeniørstudent ved HVL i Bergen. Jeg ser etter jobb som utvikler, innen sky og drift eller i sikkerhet.</span><span class="en" lang="en">Computer engineering student at HVL in Bergen, Norway. I'm looking for a job as a developer, in cloud and operations, or in security.</span></p>
     <ul class="pills"><li>Python</li><li>Java</li><li>SQL</li><li>JavaScript</li><li>Linux</li><li>Git</li></ul>
-    <div class="row"><a class="btn y" href="#prosjekter"><span class="nb" lang="nb">Prosjekter</span><span class="en" lang="en">Projects</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="cv.pdf?v=4"><span class="nb" lang="nb">Åpne CV</span><span class="en" lang="en">Open CV (Norwegian)</span></a></div>
+    <div class="row"><a class="btn y" href="#prosjekter"><span class="nb" lang="nb">Prosjekter</span><span class="en" lang="en">Projects</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="cv.pdf?v=5"><span class="nb" lang="nb">Åpne CV</span><span class="en" lang="en">Open CV (Norwegian)</span></a></div>
     <div class="soc"><span class="nb" lang="nb">Følg meg</span><span class="en" lang="en">Follow me</span>
       <a href="https://github.com/davidbgotten" aria-label="GitHub"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2 0 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.200v3.300c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
       <a href="https://www.linkedin.com/in/david-gotten-0753a1397/" aria-label="LinkedIn"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><circle cx="4.5" cy="4.5" r="2.5"/><path d="M2.5 9h4v13h-4zM9 9h3.800v1.800c.7-1.2 2-2.1 4-2.1 4 0 4.7 2.6 4.7 6V22h-4v-6.500c0-1.6 0-3.5-2.1-3.500S13 13.6 13 15.400V22H9z"/></svg></a>
@@ -232,7 +236,7 @@ nav .cta{padding:0 20px;border-radius:11px;background:var(--blue);font-weight:70
     <article class="panel">
       <div class="pic"><canvas id="net" aria-hidden="true"></canvas></div>
       <div class="txt"><h3><span class="nb" lang="nb">Sky og drift</span><span class="en" lang="en">Cloud and operations</span></h3>
-      <p><span class="nb" lang="nb">Linux og Windows, med Bash og PowerShell. I labber på HVL har jeg jobbet med Active Directory, virtuelle maskiner i Hyper-V, nettverk med VLAN og ruting, og koblet en maskin i Azure til et lokalt domene.</span><span class="en" lang="en">Linux and Windows, with Bash and PowerShell. In labs at HVL I have worked with Active Directory, virtual machines in Hyper-V and networks with VLANs and routing, and joined a machine in Azure to a local domain.</span></p></div>
+      <p><span class="nb" lang="nb">Linux og Windows, med Bash og PowerShell. I labber på HVL har jeg jobbet med Active Directory, virtuelle maskiner i Hyper-V, nettverk med VLAN og ruting, og koblet en maskin i Azure til et lokalt domene. I honeypot-prosjektet satte jeg opp en server i Azure med Terraform.</span><span class="en" lang="en">Linux and Windows, with Bash and PowerShell. In labs at HVL I have worked with Active Directory, virtual machines in Hyper-V and networks with VLANs and routing, and joined a machine in Azure to a local domain. In my honeypot project I set up a server in Azure with Terraform.</span></p></div>
     </article>
     <article class="panel">
       <div class="pic logs"><canvas id="logs" role="img" aria-label="A server log: many failed logins from one address, then one that succeeds"></canvas></div>
@@ -244,7 +248,14 @@ nav .cta{padding:0 20px;border-radius:11px;background:var(--blue);font-weight:70
 
 <section id="prosjekter"><div class="in">
   <h2><span class="nb" lang="nb">Prosjekter</span><span class="en" lang="en">Projects</span></h2>
-  <div class="duo">
+  <div class="duo four">
+    <article class="panel">
+      <div class="pic pot"><p><span class="nb" lang="nb">Mest prøvde brukernavn, 25.–27. desember 2026</span><span class="en" lang="en">Most tried user names, 25–27 December 2026</span></p><ul><li style="--w:100.0%"><code>root</code><i></i><b><span class="nb" lang="nb">2&nbsp;454</span><span class="en" lang="en">2,454</span></b></li><li style="--w:16.2%"><code>ubuntu</code><i></i><b>398</b></li><li style="--w:14.9%"><code>admin</code><i></i><b>365</b></li><li style="--w:13.0%"><code>user</code><i></i><b>320</b></li><li style="--w:4.2%"><code>debian</code><i></i><b>104</b></li></ul></div>
+      <div class="txt"><small><span class="nb" lang="nb">Sky og sikkerhet</span><span class="en" lang="en">Cloud and security</span></small><h3>Azure Honeypot</h3>
+      <p><span class="nb" lang="nb">En falsk SSH-server i Azure som registrerer innloggingsforsøk og aldri slipper noen inn. Den fikk 5&nbsp;948 forsøk på under to døgn. Tallene er offentlige, uten IP-adresser.</span><span class="en" lang="en">A fake SSH server in Azure that records login attempts and never lets anyone in. It got 5,948 attempts in under two days. The numbers are public, without IP addresses.</span></p>
+      <p class="by"><span class="nb" lang="nb">Python, Docker, Terraform, Azure. Koden er skrevet sammen med Claude, en AI-assistent</span><span class="en" lang="en">Python, Docker, Terraform, Azure. Code written together with Claude, an AI assistant</span></p>
+      <p class="ln"><a href="https://davidbgotten.github.io/azure-honeypot/"><span class="nb" lang="nb">Se statistikken</span><span class="en" lang="en">See the statistics</span></a><a href="https://github.com/davidbgotten/azure-honeypot"><span class="nb" lang="nb">Se koden</span><span class="en" lang="en">See the code</span></a></p></div>
+    </article>
     <article class="panel">
       <div class="pic">
         <span class="cap" style="left:9%"><span class="nb" lang="nb">Fanget av modellen</span><span class="en" lang="en">Caught by the model</span></span><span class="cap" style="right:9%"><span class="nb" lang="nb">Uten modell</span><span class="en" lang="en">Without a model</span></span>
@@ -305,7 +316,7 @@ nav .cta{padding:0 20px;border-radius:11px;background:var(--blue);font-weight:70
   <h2><span class="nb" lang="nb">Kontakt</span><span class="en" lang="en">Contact</span></h2>
   <p class="sub"><span class="nb" lang="nb">Jeg er åpen for stillinger innen utvikling, sky og drift og sikkerhet. Send meg gjerne en e-post.</span><span class="en" lang="en">I am open to roles in development, cloud and operations, and security. Feel free to send me an email.</span></p>
   <a class="mail" href="mailto:davigott@outlook.com">davigott@outlook.com</a>
-  <div class="row"><a class="btn" href="cv.pdf?v=4"><span class="nb" lang="nb">Åpne CV</span><span class="en" lang="en">Open CV (Norwegian)</span></a><a class="btn" href="https://www.linkedin.com/in/david-gotten-0753a1397/">LinkedIn</a><a class="btn" href="https://github.com/davidbgotten">GitHub</a><a class="btn" href="https://tryhackme.com/p/Gotten">TryHackMe</a></div>
+  <div class="row"><a class="btn" href="cv.pdf?v=5"><span class="nb" lang="nb">Åpne CV</span><span class="en" lang="en">Open CV (Norwegian)</span></a><a class="btn" href="https://www.linkedin.com/in/david-gotten-0753a1397/">LinkedIn</a><a class="btn" href="https://github.com/davidbgotten">GitHub</a><a class="btn" href="https://tryhackme.com/p/Gotten">TryHackMe</a></div>
 </div></footer>
 
 <script>
